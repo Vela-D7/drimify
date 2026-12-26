@@ -288,34 +288,14 @@ function coffeeGame(){
 
 
 const film=$('#film'), processFilm=$('#process-video');
-let requestNumber=0;
 const chapters=Array.from(document.querySelectorAll('.chapters button'));
 function setupPlayer(video,button,other){
-  const label=button.getAttribute('aria-label');
-  let pending;
   button.hidden=false;
   video.controls=false;
+  // GitHub Pages supports native byte-range seeking, including on mobile.
   async function playFrom(time){
-    const myRequest=++requestNumber;
+    if(stage.open)return;
     other.pause();
-    if(/^https?:/.test(video.src)){
-      // A browser-local URL supports seeking even on hosts without byte ranges.
-      button.setAttribute('aria-busy','true');
-      button.setAttribute('aria-label','Loading video');
-      button.disabled=true;
-      try{
-        pending ||= fetch(video.src).then(async r=>{
-          if(!r.ok)throw Error('Video unavailable');
-          const bytes=await r.arrayBuffer();
-          video.src=URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));
-        });
-        await pending;
-      }catch{pending=null}
-      button.removeAttribute('aria-busy');
-      button.setAttribute('aria-label',label);
-      button.disabled=false;
-    }
-    if(stage.open||myRequest!==requestNumber)return;
     button.hidden=true;
     video.controls=true;
     if(time!==undefined)video.currentTime=time;
@@ -338,7 +318,6 @@ processFilm.addEventListener('timeupdate',()=>{
   chapters.forEach((el,i)=>el.setAttribute('aria-current',String(now>=+el.dataset.time && (!chapters[i+1]||now<+chapters[i+1].dataset.time))));
 });
 document.querySelectorAll('.card,#promo').forEach(el=>el.addEventListener('click',()=>{
-  requestNumber++;
   film.pause();
   processFilm.pause();
 }));
