@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf9f5">
+<title>Play my work — Vela’s portfolio for Drimify</title>
+<meta name="description" content="Three playable brand concepts by Velmurugan Chokkanathan, made for the Drimify design application. Spin a prize wheel, test your reflexes and find your coffee match.">
+<link rel="icon" href="assets/vela.svg">
+<link rel="stylesheet" href="style.css?v=6">
+<script defer src="games.js?v=5"></script>
+</head>
+<body id="top">
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4.7Q6 2.4 8.2 3.6L21 11Q22.6 12 21 13L8.2 20.4Q6 21.6 6 19.3Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+<symbol id="wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2.5V10m0 4v7.5M2.5 12H10m4 0h7.5M5.3 5.3l5.3 5.3m2.8 2.8 5.3 5.3m0-13.4-5.3 5.3m-2.8 2.8-5.3 5.3"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M14 2 4 14h7l-1 8 10-12h-7z"/></symbol>
+<symbol id="coffee" viewBox="0 0 24 24"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6zm14 1h2a3 3 0 0 1 0 6h-2M6 3v2m4-2v2m4-2v2"/></symbol>
+</svg>
+<header class="wrap">
+<a class="logo" href="#top"><img alt="" src="assets/vela.svg">Vela</a>
+<nav aria-label="Main"><a href="#games">Games</a><a class="reel-nav" href="#showreel"><svg aria-hidden="true"><use href="#play"/></svg>Showreel</a><a href="#workflow">Workflow</a><a href="#about">About me</a><a class="contact" href="mailto:ai.velmuruganc@gmail.com">Get in touch <svg><use href="#out"/></svg></a></nav>
+</header>
+<main class="wrap">
+<section id="games" aria-labelledby="title">
+<div class="hero">
+<svg class="sketch pad" viewBox="0 0 142 112" aria-hidden="true">
+<g transform="rotate(-17 72 56)">
+<path d="M48 30C27 25 22 41 16 66S20 104 34 93l17-18h37c8 6 16 23 27 20 14-3 10-22 5-39-5-20-11-30-26-27-15 3-31 4-46 1Z"/>
+<path d="M36 52h20m-10-10v21M63 66h3m8 0h3"/><circle cx="93" cy="55" r="3.7"/><circle cx="105" cy="45" r="3.7"/>
+</g><path d="M15 32 5 26m23-6L23 6m18 12 3-12M122 88l10 4m-18 7 5 8"/>
+</svg>
+<h1 id="title">Play my <span>work.<svg class="swipe" viewBox="0 0 300 25" preserveAspectRatio="none"><path d="M3 21Q107 -9 295 7C194 6 92 14 5 25Z"/></svg></span></h1>
+<svg class="sketch loop" viewBox="0 0 168 112" aria-hidden="true"><path d="M7 29C49 8 113 9 107 42S56 68 69 38C85 2 154 24 145 97m-21-23 21 25 17-28"/></svg>
+<p>Three interactive brand concepts designed for <strong>Drimify.</strong></p>
+</div>
+<div class="cards">
+<button class="card orelle" data-game="orelle" aria-label="Play Petal Spin, a spin-to-win game by Orélle">
+<img src="assets/orelle.webp" alt="Orélle perfume surrounded by pink peonies">
+<span class="tag"><svg><use href="#wheel"/></svg>Spin to win</span>
+<span class="caption"><span><small>Orélle</small>Petal Spin</span><i><svg><use href="#play"/></svg></i></span>
+</button>
+<button class="card stryde" data-game="stryde" aria-label="Play Rapid Reflex, a reaction test by Stryde">
+<img src="assets/stryde.webp" alt="Black Stryde running shoe in motion against electric green">
+<span class="tag"><svg><use href="#bolt"/></svg>Reaction test</span>
+<span class="caption"><span><small>Stryde</small>Rapid Reflex</span><i><svg><use href="#play"/></svg></i></span>
+</button>
+<button class="card morro" data-game="morro" aria-label="Play Brew Match, a personality quiz by Morro">
+<img src="assets/morro.webp" alt="A Morro iced latte in a splash of espresso">
+<span class="tag"><svg><use href="#coffee"/></svg>Personality quiz</span>
+<span class="caption"><span><small>Morro</small>Brew Match</span><i><svg><use href="#play"/></svg></i></span>
+</button>
+</div>
+<div class="byline"><span>Self-initiated concepts · Fictional brands</span><a href="#making">Behind the games <svg><use href="#arrow"/></svg></a></div>
+</section>
+<section id="showreel" aria-labelledby="film-title">
+<div>
+<div class="kicker">AI advertising showreel · 00:37</div>
+<h2 id="film-title">Play the ad<span>.</span></h2>
+<p>See Orélle, Stryde and Morro in motion. I paired the game screens with AI-generated product photography, a rotating 3D cup and an original soundtrack.</p>
+<details><summary>Production credits</summary>
+<p>Concepts and edit by Velmurugan Chokkanathan with Codex. Product imagery by ChatGPT ImageGen. AI narration and instrumental music by Sound. Motion graphics built with Canvas and Three.js, with final assembly in FFmpeg.</p>
+<p>All three campaigns are self-initiated concepts. The scores and rewards are from demo sessions.</p><a class="text-link" download="Vela-Drimify-Showreel.mp4" href="assets/showreel.mp4">Download the 1080p reel (10.4 MB)</a>
+</details>
+</div>
+<div class="film-screen">
+<video id="film" controls playsinline preload="none" width="1920" height="1080" aria-label="Play the ad, a showreel of three interactive brand concepts" poster="assets/showreel.webp" src="assets/play-the-ad.mp4">
+<track kind="captions" srclang="en" label="English" src="assets/showreel.vtt">
+<a href="assets/showreel.mp4">Watch the film</a>
+</video>
+<button id="play-film" aria-label="Play showreel with sound" hidden><svg aria-hidden="true"><use href="#play"/></svg></button>
+</div>
+</section>
+<section id="workflow" aria-labelledby="process-title">
+<div>
+<div class="kicker">AI workflow · 03:00</div>
+<h2 id="process-title">Designing Petal&nbsp;Spin<span>.</span></h2>
+<p>See how an AI image edit makes room for a headline and a “Spin the wheel” button on Orélle’s campaign card. Compare both designs, check the phone layout and see the finished artwork.</p>
+<p class="credit">This demo uses automated browser actions and AI narration based on my voice. ImageGen created the new photograph off screen.</p>
+</div>
+<div>
+<div class="film-screen">
+<video id="process-video" controls playsinline preload="none" width="1440" height="1080" aria-label="Designing the Petal Spin campaign card" poster="assets/petal-spin-narrated.webp" src="assets/petal-spin-narrated.mp4">
+<track kind="captions" srclang="en" label="English" src="assets/petal-spin-narrated.vtt">
+<a href="assets/petal-spin-narrated.mp4">Watch the recording</a>
+</video>
+<button id="play-process" aria-label="Play the Petal Spin workflow with sound" hidden><svg aria-hidden="true"><use href="#play"/></svg></button>
+</div>
+<div class="chapters" aria-label="Video chapters">
+<button data-time="0">00:00 <b>Brief</b></button>
+<button data-time="15">00:15 <b>Prompt</b></button>
+<button data-time="55">00:55 <b>Compare</b></button>
+<button data-time="84">01:24 <b>Layout</b></button>
+<button data-time="140">02:20 <b>Mobile</b></button>
+<button data-time="160">02:40 <b>Export</b></button>
+</div>
+</div>
+</section>
+<section class="about" id="about">
+<div><div class="kicker">About me</div><h2>Hi, I’m Vela<span>.</span></h2>
+<p>I’m Velmurugan Chokkanathan, a creative technologist and filmmaker based in Swansea, Wales. I’ve worked on brand campaigns at RThree and edited social videos for StayTune.</p>
+<p>My MSc in Virtual Reality at Swansea University took me from the editing suite to building games and testing interactive experiences with visitors.</p>
+<a class="contact" href="https://vela.darkphasestudio.com/" target="_blank" rel="noopener">Full portfolio <svg><use href="#out"/></svg></a>
+</div>
+<div class="related"><div class="kicker">Selected projects</div>
+<a href="https://oystermouth-castle.velram619.chatgpt.site/#walk/1" target="_blank" rel="noopener"><span>Oystermouth Castle<small>Interactive 3D web tour</small></span><svg><use href="#out"/></svg></a>
+<a href="https://youtu.be/SAoyjXWpKqo" target="_blank" rel="noopener"><span>Aqua — VESHUIS<small>VR training game · Team Anchovy</small></span><svg><use href="#out"/></svg></a>
+<a href="https://vela.darkphasestudio.com/Sands-of-Time-AR/" target="_blank" rel="noopener"><span>Sands of Time AR<small>Heritage experience · Tested with 10 visitors</small></span><svg><use href="#out"/></svg></a>
+</div></section>
+<section id="making"><div class="kicker">Creative process</div><h2>Behind the games<span>.</span></h2>
+<p>Each concept starts with a different reason to play. The product shots were generated with ChatGPT ImageGen. Codex helped build the interactions in HTML, CSS and JavaScript, including the 3D cup in Three.js.</p>
+<div class="notes">
+<article><h3>Orélle</h3><p>A fragrance sample is a small invitation to try something new. The wheel turns that offer into a reveal, with a rose and gold palette drawn from the bottle.</p></article>
+<article><h3>Stryde</h3><p>The lime stripe on the shoe becomes the start signal. A three-round average and a local leaderboard give runners a reason to try again.</p><button class="text-link" id="promo"><svg><use href="#play"/></svg> Watch the vertical ad</button></article>
+<article><h3>Morro</h3><p>Choosing a coffee starts with mood, flavour and texture. Three answers change the drink in the rotating cup and unlock a personalised offer.</p><a class="text-link" href="assets/morro-story.png" target="_blank" rel="noopener">View the social post <svg><use href="#out"/></svg></a></article>
+</div></section>
+</main>
+<footer class="wrap"><a href="mailto:ai.velmuruganc@gmail.com">ai.velmuruganc@gmail.com</a><a href="https://linkedin.com/in/velmurugan-c/" target="_blank" rel="noopener">LinkedIn <svg><use href="#out"/></svg></a></footer>
+<dialog id="stage" aria-labelledby="game-title">
+<button class="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+<div id="inside"></div>
+</dialog>
+</body>
+</html>
+
+
